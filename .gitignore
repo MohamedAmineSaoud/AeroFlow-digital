@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# User data
+user_data.csv
+
+# OS junk
+Thumbs.db
+.DS_Store
